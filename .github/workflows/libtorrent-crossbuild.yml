@@ -90,7 +90,7 @@ jobs:
 
       - name: Docker - Bootstrap the boost files
         id: boost_info
-        uses: userdocs/actions/boost@317ca798b060a19b993fc5020c4206fff9769312 # main
+        uses: userdocs/actions/boost@004811b607a5e726b8fff7df49c97c5f17943866 # main
         with:
           boost_version: ""
           download_archive: true
